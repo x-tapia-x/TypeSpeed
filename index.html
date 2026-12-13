@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TypeSpeed: mide tu velocidad y precisión al escribir.">
+
+    <title>TypeSpeed | Typing Test</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Cabecera -->
+        <header class="header">
+            <a href="#" class="logo">
+                <span class="logo-icon">T</span>
+                <span>TypeSpeed</span>
+            </a>
+
+            <span class="header-label">TYPING TEST</span>
+        </header>
+
+
+        <!-- Introducción -->
+        <section class="intro">
+            <span class="eyebrow">MEJORA TU VELOCIDAD</span>
+
+            <h1>¿Qué tan rápido puedes escribir?</h1>
+
+            <p>
+                Pon a prueba tu velocidad de escritura, mejora tu precisión
+                y supera tu propio récord.
+            </p>
+        </section>
+
+
+        <!-- Estadísticas -->
+        <section class="stats">
+
+            <article class="stat-card">
+                <span class="stat-label">VELOCIDAD</span>
+
+                <div class="stat-value">
+                    <span id="wpm">0</span>
+                    <small>PPM</small>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">PRECISIÓN</span>
+
+                <div class="stat-value">
+                    <span id="accuracy">100</span>
+                    <small>%</small>
+                </div>
+            </article>
+
+            <article class="stat-card">
+                <span class="stat-label">TIEMPO</span>
+
+                <div class="stat-value">
+                    <span id="timer">90</span>
+                    <small>seg</small>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- Prueba de escritura -->
+        <section class="typing-card">
+
+            <div class="typing-header">
+                <div>
+                    <span class="section-label">PRUEBA DE ESCRITURA</span>
+                    <h2>Escribe el siguiente texto</h2>
+                </div>
+
+                <span class="time-label">
+                    <span class="time-dot"></span>
+                    <span id="timer-seconds">90</span> segundos
+                </span>
+            </div>
+
+
+            <!-- Texto de la prueba -->
+            <div class="text-container">
+
+                <p id="text-to-type" hidden></p>
+
+                <div class="loading-message" id="loading-message">
+                    <span class="loader"></span>
+                    Preparando una nueva prueba...
+                </div>
+
+            </div>
+
+
+            <!-- Controles -->
+            <div class="typing-controls">
+
+                <button type="button" class="button-secondary" id="restart-button">
+                    <span>↻</span>
+                    Reiniciar
+                </button>
+
+                <button type="button" class="button-primary" id="new-button">
+                    Nueva partida
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Resultados -->
+        <section class="results-card" id="results" hidden>
+
+            <div class="results-heading">
+                <span class="eyebrow">PRUEBA FINALIZADA</span>
+
+                <h2>¡Buen trabajo!</h2>
+
+                <p>Estos son los resultados de tu prueba.</p>
+            </div>
+
+            <div class="results-grid">
+
+                <article class="result-item">
+                    <span>Velocidad</span>
+                    <strong id="final-wpm">0 PPM</strong>
+                </article>
+
+                <article class="result-item">
+                    <span>Precisión</span>
+                    <strong id="final-accuracy">100%</strong>
+                </article>
+
+                <article class="result-item">
+                    <span>Errores</span>
+                    <strong id="final-errors">0</strong>
+                </article>
+
+            </div>
+
+            <button type="button" class="button-primary" id="try-again-button">
+                Volver a intentarlo
+                <span>→</span>
+            </button>
+
+        </section>
+
+
+        <!-- Instrucciones -->
+        <section class="instructions">
+
+            <div class="instruction-item">
+                <span class="instruction-number">01</span>
+
+                <div>
+                    <strong>Comienza</strong>
+                    <p>Empieza a escribir para iniciar el cronómetro.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <span class="instruction-number">02</span>
+
+                <div>
+                    <strong>Escribe</strong>
+                    <p>Introduce el texto directamente con tu teclado.</p>
+                </div>
+            </div>
+
+            <div class="instruction-item">
+                <span class="instruction-number">03</span>
+
+                <div>
+                    <strong>Mejora</strong>
+                    <p>Consulta tus resultados al finalizar.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Pie de página -->
+        <footer class="footer">
+            <p>TypeSpeed <span>·</span> Typing Speed Test</p>
+        </footer>
+
+    </main>
+
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
